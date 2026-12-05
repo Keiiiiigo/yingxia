@@ -29,7 +29,7 @@ for (name, pixels) in sizes {
     NSColor(srgbRed: 0.08, green: 0.19, blue: 0.29, alpha: 1).setFill()
     tile.fill()
     NSGraphicsContext.restoreGraphicsState()
-    // 墨绿：上深下略亮，克制渐变
+    // 藏青：上深下略亮，克制渐变
     NSGradient(colors: [
         NSColor(srgbRed: 0.15, green: 0.30, blue: 0.47, alpha: 1),
         NSColor(srgbRed: 0.09, green: 0.20, blue: 0.31, alpha: 1),
@@ -55,7 +55,7 @@ for (name, pixels) in sizes {
     arrow.lineCapStyle = .round
     arrow.lineJoinStyle = .round
     arrow.stroke()
-    // 一点浅绿：那「一刻」
+    // 一点浅蓝：那「一刻」
     NSColor(srgbRed: 0.56, green: 0.69, blue: 0.82, alpha: 1).setFill()
     NSBezierPath(ovalIn: NSRect(x: 724, y: 654, width: 92, height: 92)).fill()
     NSGraphicsContext.restoreGraphicsState()
