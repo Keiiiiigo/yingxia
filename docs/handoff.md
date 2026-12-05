@@ -4,7 +4,7 @@
 
 12-01 晚：新增 MCP 服务 app/src/mcp.mjs（0.4.0），AI agent 可调用 download_video 下载；npm test 共 28 项。详见 spec.md 阶段五、progress.md。
 
-12-01 最新：产品改名「影匣」(yingxia)，界面改为墨绿单栏，准备以 MIT 许可公开到 GitHub。详见 spec.md 阶段四和 progress.md 2026-12-01。
+12-01 最新：产品改名「影匣」(yingxia)，界面改为藏青单栏，准备以 MIT 许可公开到 GitHub。详见 spec.md 阶段四和 progress.md 2026-12-01。
 
 11-29：本机网络代理导致的抖音/B站识别失败已恢复，同一批链接经 CLI 和原生窗口均下载成功（含页面检查 8 秒上限之后的真实 CLI 下载），B站登录后 1080P 再次通过。22 项单元/IPC 测试、语法检查和 1 项媒体验证通过。详见 progress.md 2026-11-29。
 

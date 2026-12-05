@@ -14,7 +14,7 @@
 - app/package.json、app/package-lock.json：本地依赖和命令。
 - app/node_modules/：只在本地安装，不提交。
 - docs/：规格、决策、验收与交接，不保存 Cookie 或签名 URL。
-- design/ui/：界面截图（README 配图），可提交；不放无关素材。
+- design/ui/：界面截图/设计图，可提交；不放无关素材。README 目前不引用它们，截图需改后重截。
 - scratch/browser-profile/：项目独立 Chrome 配置和登录状态；不提交、不读取日常 Chrome 配置。
 - scratch/runs/<时间戳-随机ID>/：中间媒体与失败产物，保留，不自动删除。
 - scratch/tests/：生成测试素材，保留，不自动删除。
